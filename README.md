@@ -21,10 +21,11 @@ StudySync is a high-fidelity landing page project developed to master advanced C
    ```bash
    git clone [https://github.com/your-username/studysync-frontend.git](https://github.com/your-username/studysync-frontend.git)
 
-2.Navigate to the project directory:
+2. Navigate to the project directory:
+   ```bash
+    cd studysync-frontend
 
-``` Bash
-cd studysync-frontend
+
 3. Open 1-index.html in your browser to view the final version.
 
 Technical Implementation Details
