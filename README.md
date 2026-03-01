@@ -23,6 +23,7 @@ StudySync is a high-fidelity landing page project developed to master advanced C
 
 2. Navigate to the project directory:
    ```bash
+    
     cd studysync-frontend
 
 
